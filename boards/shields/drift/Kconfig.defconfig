@@ -1,7 +1,7 @@
 if SHIELD_DRIFT_CENTRAL_DONGLE
 
 config ZMK_KEYBOARD_NAME
-    default "Drift V3 Dongle"
+    default "Drift V3 DYA"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
